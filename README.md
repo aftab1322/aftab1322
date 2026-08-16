@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Aftab Malik 👋
 
-<!--
-**aftab1322/aftab1322** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Power BI | SQL | Excel | Python
 
-Here are some ideas to get you started:
+I'm a B.Tech Computer Science graduate building skills in data analytics and business intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- Power BI
+- SQL
+- Excel
+- Python
+- Power Query
+- DAX
+- Data Analysis
+- Data Visualization
+
+### 📊 Featured Project
+**Sales Performance Dashboard**
+- Built an interactive dashboard using Power BI
+- Analyzed sales trends, products, regions, and key business metrics
+
+### 🎯 Currently Learning
+Data Analytics | SQL | Power BI | Python
